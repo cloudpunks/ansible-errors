@@ -1,5 +1,17 @@
 # Changelog
 
+## [4.14.0](https://github.com/rolehippie/errors/compare/v4.13.3...v4.14.0) (2026-11-30)
+
+* automated readme update [skip ci] ([51e277a](https://github.com/rolehippie/errors/commit/51e277a85e0554f9c85f7e7b6303e0495cbe19f6))
+
+### Dependencies
+
+* **minor:** update webhippie/errors docker tag to v2.12.0 ([#119](https://github.com/rolehippie/errors/issues/119)) ([45d9aeb](https://github.com/rolehippie/errors/commit/45d9aebb0f7b8438fc804c664d628e0ba02daf4e))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#120](https://github.com/rolehippie/errors/issues/120)) ([eb7b88c](https://github.com/rolehippie/errors/commit/eb7b88c0dafdc64d24420b373c5b2737f5782c2a))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#122](https://github.com/rolehippie/errors/issues/122)) ([6632ac0](https://github.com/rolehippie/errors/commit/6632ac0b5c525ac0e702b8b56bea5ce9d2fb3476))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#121](https://github.com/rolehippie/errors/issues/121)) ([5c59c47](https://github.com/rolehippie/errors/commit/5c59c4791921037513a3ffb3341f3a0a02b3e619))
+* **mise:** update dependency prek to v0.5.12 ([#123](https://github.com/rolehippie/errors/issues/123)) ([6628b1c](https://github.com/rolehippie/errors/commit/6628b1c75533eee3b50fdae80cc600fc5e484b26))
+
 ## [4.13.3](https://github.com/rolehippie/errors/compare/v4.13.2...v4.13.3) (2026-11-23)
 
 * automated readme update [skip ci] ([2b560ac](https://github.com/rolehippie/errors/commit/2b560ac856a449c4df5c454892596e1a95fa9655))
